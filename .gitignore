@@ -1,0 +1,11 @@
+# 克隆倉庫
+git clone https://github.com/YOUR_USERNAME/logistics-ocr-android.git
+cd logistics-ocr-android
+
+# 複製源代碼
+cp -r /home/ubuntu/logistics_ocr_android/* .
+
+# 提交代碼
+git add .
+git commit -m "Initial commit: Add logistics OCR Android app"
+git push origin main
